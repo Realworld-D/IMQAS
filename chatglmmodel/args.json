@@ -1,0 +1,9 @@
+{
+  "ckpt_path": "/home/ma-user-work/checkpoint/rank_0/glm2_6b.ckpt",
+  "tokenize_model_path": "/home/ma-user/work/chatglm2_6b_lora/tokenizer.model",
+  "output_dir": "/home/ma-user/work/mindir",
+  "model_name": "glm2",
+  "train_mode": "origin",
+  "size": 6,
+  "seq_length": 2048
+}
