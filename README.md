@@ -9,8 +9,6 @@
 ## 作品信息
 - 作品名称：智能医疗问答系统
 - 团队名称：Zafu_slack
-- 团队成员：杜增杰、李程、刘中斌、罗瑞康
-- 指导老师：吴达胜
 
 ## 相关链接
 https://competition.huaweicloud.com/information/1000041979/html13
